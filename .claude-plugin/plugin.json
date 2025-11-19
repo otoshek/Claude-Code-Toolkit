@@ -1,0 +1,20 @@
+{
+  "name": "claude-code-toolkit",
+  "version": "1.0.0",
+  "description": "Django and React development toolkit with setup automation, authentication configuration, and UI framework integration",
+  "author": {
+    "name": "Otoshek Dev",
+    "email": "support@otoshek.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "django",
+    "react",
+    "authentication",
+    "django-allauth",
+    "shadcn",
+    "tailwind",
+    "development",
+    "setup"
+  ]
+}
