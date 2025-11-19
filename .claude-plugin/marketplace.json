@@ -1,5 +1,5 @@
 {
-  "id": "claude-code-toolkit",
+  "name": "claude-code-toolkit",
   "owner": {
     "name": "Otoshek Dev",
     "email": "support@otoshek.com"
@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "claude-code-toolkit",
-      "source": ".",
+      "source": "./",
       "description": "Django and React development toolkit with setup automation, authentication configuration, and UI framework integration",
       "version": "1.0.0",
       "author": {
